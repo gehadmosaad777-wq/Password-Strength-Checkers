@@ -1,0 +1,1281 @@
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.ubuntu.com>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+Breakpoint 1 at 0x4011af
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 1, 0x00000000004011af in analyze_password ()
+=> 0x4011af <analyze_password>:	push   %rbp
+rax            0x7fffffffda40      140737488345664
+rdx            0x7fffffffda40      140737488345664
+rdi            0x7fffffffda40      140737488345664
+rsp            0x7fffffffda38      0x7fffffffda38
+rbp            0x7fffffffda90      0x7fffffffda90
+eflags         0x202               [ IF ]
+0x00000000004011b0 in analyze_password ()
+1: x/i $pc
+=> 0x4011b0 <analyze_password+1>:	mov    %rsp,%rbp
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda30
+6: $rbp = (void *) 0x7fffffffda90
+7: $eflags = [ IF ]
+0x00000000004011b3 in analyze_password ()
+1: x/i $pc
+=> 0x4011b3 <analyze_password+4>:	sub    $0x30,%rsp
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda30
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011b7 in analyze_password ()
+1: x/i $pc
+=> 0x4011b7 <analyze_password+8>:	mov    %rdi,-0x28(%rbp)
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011bb in analyze_password ()
+1: x/i $pc
+=> 0x4011bb <analyze_password+12>:	movl   $0x0,-0x4(%rbp)
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011c2 in analyze_password ()
+1: x/i $pc
+=> 0x4011c2 <analyze_password+19>:	movl   $0x0,-0x8(%rbp)
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011c9 in analyze_password ()
+1: x/i $pc
+=> 0x4011c9 <analyze_password+26>:	movl   $0x0,-0xc(%rbp)
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011d0 in analyze_password ()
+1: x/i $pc
+=> 0x4011d0 <analyze_password+33>:	movl   $0x0,-0x10(%rbp)
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011d7 in analyze_password ()
+1: x/i $pc
+=> 0x4011d7 <analyze_password+40>:	movl   $0x0,-0x14(%rbp)
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011de in analyze_password ()
+1: x/i $pc
+=> 0x4011de <analyze_password+47>:	movl   $0x0,-0x18(%rbp)
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011e5 in analyze_password ()
+1: x/i $pc
+=> 0x4011e5 <analyze_password+54>:	jmp    0x40123c <analyze_password+141>
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x000000000040123c in analyze_password ()
+1: x/i $pc
+=> 0x40123c <analyze_password+141>:	mov    -0x18(%rbp),%eax
+2: $rax = 140737488345664
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x000000000040123f in analyze_password ()
+1: x/i $pc
+=> 0x40123f <analyze_password+144>:	movslq %eax,%rdx
+2: $rax = 0
+3: $rdx = 140737488345664
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x0000000000401242 in analyze_password ()
+1: x/i $pc
+=> 0x401242 <analyze_password+147>:	mov    -0x28(%rbp),%rax
+2: $rax = 0
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x0000000000401246 in analyze_password ()
+1: x/i $pc
+=> 0x401246 <analyze_password+151>:	add    %rdx,%rax
+2: $rax = 140737488345664
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x0000000000401249 in analyze_password ()
+1: x/i $pc
+=> 0x401249 <analyze_password+154>:	movzbl (%rax),%eax
+2: $rax = 140737488345664
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040124c in analyze_password ()
+1: x/i $pc
+=> 0x40124c <analyze_password+157>:	test   %al,%al
+2: $rax = 97
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040124e in analyze_password ()
+1: x/i $pc
+=> 0x40124e <analyze_password+159>:	jne    0x4011e7 <analyze_password+56>
+2: $rax = 97
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011e7 in analyze_password ()
+1: x/i $pc
+=> 0x4011e7 <analyze_password+56>:	mov    -0x18(%rbp),%eax
+2: $rax = 97
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011ea in analyze_password ()
+1: x/i $pc
+=> 0x4011ea <analyze_password+59>:	movslq %eax,%rdx
+2: $rax = 0
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011ed in analyze_password ()
+1: x/i $pc
+=> 0x4011ed <analyze_password+62>:	mov    -0x28(%rbp),%rax
+2: $rax = 0
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011f1 in analyze_password ()
+1: x/i $pc
+=> 0x4011f1 <analyze_password+66>:	add    %rdx,%rax
+2: $rax = 140737488345664
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011f4 in analyze_password ()
+1: x/i $pc
+=> 0x4011f4 <analyze_password+69>:	movzbl (%rax),%eax
+2: $rax = 140737488345664
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011f7 in analyze_password ()
+1: x/i $pc
+=> 0x4011f7 <analyze_password+72>:	movsbl %al,%eax
+2: $rax = 97
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011fa in analyze_password ()
+1: x/i $pc
+=> 0x4011fa <analyze_password+75>:	mov    %eax,%edi
+2: $rax = 97
+3: $rdx = 0
+4: $rdi = 140737488345664
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011fc in analyze_password ()
+1: x/i $pc
+=> 0x4011fc <analyze_password+77>:	call   0x401166 <char_type>
+2: $rax = 97
+3: $rdx = 0
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401201 in analyze_password ()
+1: x/i $pc
+=> 0x401201 <analyze_password+82>:	mov    %eax,-0x1c(%rbp)
+2: $rax = 1
+3: $rdx = 0
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF PF AF SF IF ]
+0x0000000000401204 in analyze_password ()
+1: x/i $pc
+=> 0x401204 <analyze_password+85>:	cmpl   $0x1,-0x1c(%rbp)
+2: $rax = 1
+3: $rdx = 0
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF PF AF SF IF ]
+0x0000000000401208 in analyze_password ()
+1: x/i $pc
+=> 0x401208 <analyze_password+89>:	jne    0x401213 <analyze_password+100>
+2: $rax = 1
+3: $rdx = 0
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x000000000040120a in analyze_password ()
+1: x/i $pc
+=> 0x40120a <analyze_password+91>:	movl   $0x1,-0x4(%rbp)
+2: $rax = 1
+3: $rdx = 0
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x0000000000401211 in analyze_password ()
+1: x/i $pc
+=> 0x401211 <analyze_password+98>:	jmp    0x401238 <analyze_password+137>
+2: $rax = 1
+3: $rdx = 0
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x0000000000401238 in analyze_password ()
+1: x/i $pc
+=> 0x401238 <analyze_password+137>:	addl   $0x1,-0x18(%rbp)
+2: $rax = 1
+3: $rdx = 0
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x000000000040123c in analyze_password ()
+1: x/i $pc
+=> 0x40123c <analyze_password+141>:	mov    -0x18(%rbp),%eax
+2: $rax = 1
+3: $rdx = 0
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040123f in analyze_password ()
+1: x/i $pc
+=> 0x40123f <analyze_password+144>:	movslq %eax,%rdx
+2: $rax = 1
+3: $rdx = 0
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401242 in analyze_password ()
+1: x/i $pc
+=> 0x401242 <analyze_password+147>:	mov    -0x28(%rbp),%rax
+2: $rax = 1
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401246 in analyze_password ()
+1: x/i $pc
+=> 0x401246 <analyze_password+151>:	add    %rdx,%rax
+2: $rax = 140737488345664
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401249 in analyze_password ()
+1: x/i $pc
+=> 0x401249 <analyze_password+154>:	movzbl (%rax),%eax
+2: $rax = 140737488345665
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x000000000040124c in analyze_password ()
+1: x/i $pc
+=> 0x40124c <analyze_password+157>:	test   %al,%al
+2: $rax = 66
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x000000000040124e in analyze_password ()
+1: x/i $pc
+=> 0x40124e <analyze_password+159>:	jne    0x4011e7 <analyze_password+56>
+2: $rax = 66
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011e7 in analyze_password ()
+1: x/i $pc
+=> 0x4011e7 <analyze_password+56>:	mov    -0x18(%rbp),%eax
+2: $rax = 66
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011ea in analyze_password ()
+1: x/i $pc
+=> 0x4011ea <analyze_password+59>:	movslq %eax,%rdx
+2: $rax = 1
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011ed in analyze_password ()
+1: x/i $pc
+=> 0x4011ed <analyze_password+62>:	mov    -0x28(%rbp),%rax
+2: $rax = 1
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011f1 in analyze_password ()
+1: x/i $pc
+=> 0x4011f1 <analyze_password+66>:	add    %rdx,%rax
+2: $rax = 140737488345664
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011f4 in analyze_password ()
+1: x/i $pc
+=> 0x4011f4 <analyze_password+69>:	movzbl (%rax),%eax
+2: $rax = 140737488345665
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011f7 in analyze_password ()
+1: x/i $pc
+=> 0x4011f7 <analyze_password+72>:	movsbl %al,%eax
+2: $rax = 66
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011fa in analyze_password ()
+1: x/i $pc
+=> 0x4011fa <analyze_password+75>:	mov    %eax,%edi
+2: $rax = 66
+3: $rdx = 1
+4: $rdi = 97
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011fc in analyze_password ()
+1: x/i $pc
+=> 0x4011fc <analyze_password+77>:	call   0x401166 <char_type>
+2: $rax = 66
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x0000000000401201 in analyze_password ()
+1: x/i $pc
+=> 0x401201 <analyze_password+82>:	mov    %eax,-0x1c(%rbp)
+2: $rax = 2
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF PF AF SF IF ]
+0x0000000000401204 in analyze_password ()
+1: x/i $pc
+=> 0x401204 <analyze_password+85>:	cmpl   $0x1,-0x1c(%rbp)
+2: $rax = 2
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF PF AF SF IF ]
+0x0000000000401208 in analyze_password ()
+1: x/i $pc
+=> 0x401208 <analyze_password+89>:	jne    0x401213 <analyze_password+100>
+2: $rax = 2
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401213 in analyze_password ()
+1: x/i $pc
+=> 0x401213 <analyze_password+100>:	cmpl   $0x2,-0x1c(%rbp)
+2: $rax = 2
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401217 in analyze_password ()
+1: x/i $pc
+=> 0x401217 <analyze_password+104>:	jne    0x401222 <analyze_password+115>
+2: $rax = 2
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x0000000000401219 in analyze_password ()
+1: x/i $pc
+=> 0x401219 <analyze_password+106>:	movl   $0x1,-0x8(%rbp)
+2: $rax = 2
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x0000000000401220 in analyze_password ()
+1: x/i $pc
+=> 0x401220 <analyze_password+113>:	jmp    0x401238 <analyze_password+137>
+2: $rax = 2
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x0000000000401238 in analyze_password ()
+1: x/i $pc
+=> 0x401238 <analyze_password+137>:	addl   $0x1,-0x18(%rbp)
+2: $rax = 2
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x000000000040123c in analyze_password ()
+1: x/i $pc
+=> 0x40123c <analyze_password+141>:	mov    -0x18(%rbp),%eax
+2: $rax = 2
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040123f in analyze_password ()
+1: x/i $pc
+=> 0x40123f <analyze_password+144>:	movslq %eax,%rdx
+2: $rax = 2
+3: $rdx = 1
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401242 in analyze_password ()
+1: x/i $pc
+=> 0x401242 <analyze_password+147>:	mov    -0x28(%rbp),%rax
+2: $rax = 2
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401246 in analyze_password ()
+1: x/i $pc
+=> 0x401246 <analyze_password+151>:	add    %rdx,%rax
+2: $rax = 140737488345664
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401249 in analyze_password ()
+1: x/i $pc
+=> 0x401249 <analyze_password+154>:	movzbl (%rax),%eax
+2: $rax = 140737488345666
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x000000000040124c in analyze_password ()
+1: x/i $pc
+=> 0x40124c <analyze_password+157>:	test   %al,%al
+2: $rax = 51
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x000000000040124e in analyze_password ()
+1: x/i $pc
+=> 0x40124e <analyze_password+159>:	jne    0x4011e7 <analyze_password+56>
+2: $rax = 51
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011e7 in analyze_password ()
+1: x/i $pc
+=> 0x4011e7 <analyze_password+56>:	mov    -0x18(%rbp),%eax
+2: $rax = 51
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011ea in analyze_password ()
+1: x/i $pc
+=> 0x4011ea <analyze_password+59>:	movslq %eax,%rdx
+2: $rax = 2
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011ed in analyze_password ()
+1: x/i $pc
+=> 0x4011ed <analyze_password+62>:	mov    -0x28(%rbp),%rax
+2: $rax = 2
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011f1 in analyze_password ()
+1: x/i $pc
+=> 0x4011f1 <analyze_password+66>:	add    %rdx,%rax
+2: $rax = 140737488345664
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011f4 in analyze_password ()
+1: x/i $pc
+=> 0x4011f4 <analyze_password+69>:	movzbl (%rax),%eax
+2: $rax = 140737488345666
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011f7 in analyze_password ()
+1: x/i $pc
+=> 0x4011f7 <analyze_password+72>:	movsbl %al,%eax
+2: $rax = 51
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011fa in analyze_password ()
+1: x/i $pc
+=> 0x4011fa <analyze_password+75>:	mov    %eax,%edi
+2: $rax = 51
+3: $rdx = 2
+4: $rdi = 66
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011fc in analyze_password ()
+1: x/i $pc
+=> 0x4011fc <analyze_password+77>:	call   0x401166 <char_type>
+2: $rax = 51
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x0000000000401201 in analyze_password ()
+1: x/i $pc
+=> 0x401201 <analyze_password+82>:	mov    %eax,-0x1c(%rbp)
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF PF AF SF IF ]
+0x0000000000401204 in analyze_password ()
+1: x/i $pc
+=> 0x401204 <analyze_password+85>:	cmpl   $0x1,-0x1c(%rbp)
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF PF AF SF IF ]
+0x0000000000401208 in analyze_password ()
+1: x/i $pc
+=> 0x401208 <analyze_password+89>:	jne    0x401213 <analyze_password+100>
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401213 in analyze_password ()
+1: x/i $pc
+=> 0x401213 <analyze_password+100>:	cmpl   $0x2,-0x1c(%rbp)
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401217 in analyze_password ()
+1: x/i $pc
+=> 0x401217 <analyze_password+104>:	jne    0x401222 <analyze_password+115>
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401222 in analyze_password ()
+1: x/i $pc
+=> 0x401222 <analyze_password+115>:	cmpl   $0x3,-0x1c(%rbp)
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401226 in analyze_password ()
+1: x/i $pc
+=> 0x401226 <analyze_password+119>:	jne    0x401231 <analyze_password+130>
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x0000000000401228 in analyze_password ()
+1: x/i $pc
+=> 0x401228 <analyze_password+121>:	movl   $0x1,-0xc(%rbp)
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x000000000040122f in analyze_password ()
+1: x/i $pc
+=> 0x40122f <analyze_password+128>:	jmp    0x401238 <analyze_password+137>
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x0000000000401238 in analyze_password ()
+1: x/i $pc
+=> 0x401238 <analyze_password+137>:	addl   $0x1,-0x18(%rbp)
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x000000000040123c in analyze_password ()
+1: x/i $pc
+=> 0x40123c <analyze_password+141>:	mov    -0x18(%rbp),%eax
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x000000000040123f in analyze_password ()
+1: x/i $pc
+=> 0x40123f <analyze_password+144>:	movslq %eax,%rdx
+2: $rax = 3
+3: $rdx = 2
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x0000000000401242 in analyze_password ()
+1: x/i $pc
+=> 0x401242 <analyze_password+147>:	mov    -0x28(%rbp),%rax
+2: $rax = 3
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x0000000000401246 in analyze_password ()
+1: x/i $pc
+=> 0x401246 <analyze_password+151>:	add    %rdx,%rax
+2: $rax = 140737488345664
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x0000000000401249 in analyze_password ()
+1: x/i $pc
+=> 0x401249 <analyze_password+154>:	movzbl (%rax),%eax
+2: $rax = 140737488345667
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040124c in analyze_password ()
+1: x/i $pc
+=> 0x40124c <analyze_password+157>:	test   %al,%al
+2: $rax = 33
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040124e in analyze_password ()
+1: x/i $pc
+=> 0x40124e <analyze_password+159>:	jne    0x4011e7 <analyze_password+56>
+2: $rax = 33
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011e7 in analyze_password ()
+1: x/i $pc
+=> 0x4011e7 <analyze_password+56>:	mov    -0x18(%rbp),%eax
+2: $rax = 33
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011ea in analyze_password ()
+1: x/i $pc
+=> 0x4011ea <analyze_password+59>:	movslq %eax,%rdx
+2: $rax = 3
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011ed in analyze_password ()
+1: x/i $pc
+=> 0x4011ed <analyze_password+62>:	mov    -0x28(%rbp),%rax
+2: $rax = 3
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011f1 in analyze_password ()
+1: x/i $pc
+=> 0x4011f1 <analyze_password+66>:	add    %rdx,%rax
+2: $rax = 140737488345664
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004011f4 in analyze_password ()
+1: x/i $pc
+=> 0x4011f4 <analyze_password+69>:	movzbl (%rax),%eax
+2: $rax = 140737488345667
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011f7 in analyze_password ()
+1: x/i $pc
+=> 0x4011f7 <analyze_password+72>:	movsbl %al,%eax
+2: $rax = 33
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011fa in analyze_password ()
+1: x/i $pc
+=> 0x4011fa <analyze_password+75>:	mov    %eax,%edi
+2: $rax = 33
+3: $rdx = 3
+4: $rdi = 51
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004011fc in analyze_password ()
+1: x/i $pc
+=> 0x4011fc <analyze_password+77>:	call   0x401166 <char_type>
+2: $rax = 33
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401201 in analyze_password ()
+1: x/i $pc
+=> 0x401201 <analyze_password+82>:	mov    %eax,-0x1c(%rbp)
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF AF SF IF ]
+0x0000000000401204 in analyze_password ()
+1: x/i $pc
+=> 0x401204 <analyze_password+85>:	cmpl   $0x1,-0x1c(%rbp)
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF AF SF IF ]
+0x0000000000401208 in analyze_password ()
+1: x/i $pc
+=> 0x401208 <analyze_password+89>:	jne    0x401213 <analyze_password+100>
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x0000000000401213 in analyze_password ()
+1: x/i $pc
+=> 0x401213 <analyze_password+100>:	cmpl   $0x2,-0x1c(%rbp)
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x0000000000401217 in analyze_password ()
+1: x/i $pc
+=> 0x401217 <analyze_password+104>:	jne    0x401222 <analyze_password+115>
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401222 in analyze_password ()
+1: x/i $pc
+=> 0x401222 <analyze_password+115>:	cmpl   $0x3,-0x1c(%rbp)
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401226 in analyze_password ()
+1: x/i $pc
+=> 0x401226 <analyze_password+119>:	jne    0x401231 <analyze_password+130>
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401231 in analyze_password ()
+1: x/i $pc
+=> 0x401231 <analyze_password+130>:	movl   $0x1,-0x10(%rbp)
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401238 in analyze_password ()
+1: x/i $pc
+=> 0x401238 <analyze_password+137>:	addl   $0x1,-0x18(%rbp)
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040123c in analyze_password ()
+1: x/i $pc
+=> 0x40123c <analyze_password+141>:	mov    -0x18(%rbp),%eax
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040123f in analyze_password ()
+1: x/i $pc
+=> 0x40123f <analyze_password+144>:	movslq %eax,%rdx
+2: $rax = 4
+3: $rdx = 3
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401242 in analyze_password ()
+1: x/i $pc
+=> 0x401242 <analyze_password+147>:	mov    -0x28(%rbp),%rax
+2: $rax = 4
+3: $rdx = 4
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401246 in analyze_password ()
+1: x/i $pc
+=> 0x401246 <analyze_password+151>:	add    %rdx,%rax
+2: $rax = 140737488345664
+3: $rdx = 4
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401249 in analyze_password ()
+1: x/i $pc
+=> 0x401249 <analyze_password+154>:	movzbl (%rax),%eax
+2: $rax = 140737488345668
+3: $rdx = 4
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x000000000040124c in analyze_password ()
+1: x/i $pc
+=> 0x40124c <analyze_password+157>:	test   %al,%al
+2: $rax = 0
+3: $rdx = 4
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x000000000040124e in analyze_password ()
+1: x/i $pc
+=> 0x40124e <analyze_password+159>:	jne    0x4011e7 <analyze_password+56>
+2: $rax = 0
+3: $rdx = 4
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x0000000000401250 in analyze_password ()
+1: x/i $pc
+=> 0x401250 <analyze_password+161>:	cmpl   $0x7,-0x18(%rbp)
+2: $rax = 0
+3: $rdx = 4
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF ZF IF ]
+0x0000000000401254 in analyze_password ()
+1: x/i $pc
+=> 0x401254 <analyze_password+165>:	jle    0x40125c <analyze_password+173>
+2: $rax = 0
+3: $rdx = 4
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF AF SF IF ]
+0x000000000040125c in analyze_password ()
+1: x/i $pc
+=> 0x40125c <analyze_password+173>:	mov    $0x402008,%edi
+2: $rax = 0
+3: $rdx = 4
+4: $rdi = 33
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF AF SF IF ]
+0x0000000000401261 in analyze_password ()
+1: x/i $pc
+=> 0x401261 <analyze_password+178>:	call   0x401030 <puts@plt>
+2: $rax = 0
+3: $rdx = 4
+4: $rdi = 4202504
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ CF AF SF IF ]
+0x0000000000401266 in analyze_password ()
+1: x/i $pc
+=> 0x401266 <analyze_password+183>:	cmpl   $0x0,-0x4(%rbp)
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040126a in analyze_password ()
+1: x/i $pc
+=> 0x40126a <analyze_password+187>:	je     0x401272 <analyze_password+195>
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040126c in analyze_password ()
+1: x/i $pc
+=> 0x40126c <analyze_password+189>:	addl   $0x1,-0x14(%rbp)
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401270 in analyze_password ()
+1: x/i $pc
+=> 0x401270 <analyze_password+193>:	jmp    0x40127c <analyze_password+205>
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040127c in analyze_password ()
+1: x/i $pc
+=> 0x40127c <analyze_password+205>:	cmpl   $0x0,-0x8(%rbp)
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401280 in analyze_password ()
+1: x/i $pc
+=> 0x401280 <analyze_password+209>:	je     0x401288 <analyze_password+217>
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401282 in analyze_password ()
+1: x/i $pc
+=> 0x401282 <analyze_password+211>:	addl   $0x1,-0x14(%rbp)
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401286 in analyze_password ()
+1: x/i $pc
+=> 0x401286 <analyze_password+215>:	jmp    0x401292 <analyze_password+227>
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401292 in analyze_password ()
+1: x/i $pc
+=> 0x401292 <analyze_password+227>:	cmpl   $0x0,-0xc(%rbp)
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401296 in analyze_password ()
+1: x/i $pc
+=> 0x401296 <analyze_password+231>:	je     0x40129e <analyze_password+239>
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x0000000000401298 in analyze_password ()
+1: x/i $pc
+=> 0x401298 <analyze_password+233>:	addl   $0x1,-0x14(%rbp)
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x000000000040129c in analyze_password ()
+1: x/i $pc
+=> 0x40129c <analyze_password+237>:	jmp    0x4012a8 <analyze_password+249>
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004012a8 in analyze_password ()
+1: x/i $pc
+=> 0x4012a8 <analyze_password+249>:	cmpl   $0x0,-0x10(%rbp)
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ PF IF ]
+0x00000000004012ac in analyze_password ()
+1: x/i $pc
+=> 0x4012ac <analyze_password+253>:	je     0x4012b4 <analyze_password+261>
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004012ae in analyze_password ()
+1: x/i $pc
+=> 0x4012ae <analyze_password+255>:	addl   $0x1,-0x14(%rbp)
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+
+
+
+7: $eflags = [ IF ]
+0x00000000004012b2 in analyze_password ()
+1: x/i $pc
+=> 0x4012b2 <analyze_password+259>:	jmp    0x4012be <analyze_password+271>
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004012be in analyze_password ()
+1: x/i $pc
+=> 0x4012be <analyze_password+271>:	mov    -0x14(%rbp),%eax
+2: $rax = 30
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004012c1 in analyze_password ()
+1: x/i $pc
+=> 0x4012c1 <analyze_password+274>:	leave
+2: $rax = 4
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda00
+6: $rbp = (void *) 0x7fffffffda30
+7: $eflags = [ IF ]
+0x00000000004012c2 in analyze_password ()
+1: x/i $pc
+=> 0x4012c2 <analyze_password+275>:	ret
+2: $rax = 4
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda38
+6: $rbp = (void *) 0x7fffffffda90
+7: $eflags = [ IF ]
+0x0000000000401361 in main ()
+1: x/i $pc
+=> 0x401361 <main+158>:	mov    %eax,-0x4(%rbp)
+2: $rax = 4
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda40
+6: $rbp = (void *) 0x7fffffffda90
+7: $eflags = [ IF ]
+0x0000000000401364 in main ()
+1: x/i $pc
+=> 0x401364 <main+161>:	cmpl   $0x2,-0x4(%rbp)
+2: $rax = 4
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda40
+6: $rbp = (void *) 0x7fffffffda90
+7: $eflags = [ IF ]
+0x0000000000401368 in main ()
+1: x/i $pc
+=> 0x401368 <main+165>:	jg     0x401376 <main+179>
+2: $rax = 4
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda40
+6: $rbp = (void *) 0x7fffffffda90
+7: $eflags = [ IF ]
+0x0000000000401376 in main ()
+1: x/i $pc
+=> 0x401376 <main+179>:	cmpl   $0x4,-0x4(%rbp)
+2: $rax = 4
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda40
+6: $rbp = (void *) 0x7fffffffda90
+7: $eflags = [ IF ]
+0x000000000040137a in main ()
+1: x/i $pc
+=> 0x40137a <main+183>:	jg     0x401388 <main+197>
+2: $rax = 4
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda40
+6: $rbp = (void *) 0x7fffffffda90
+7: $eflags = [ PF ZF IF ]
+0x000000000040137c in main ()
+1: x/i $pc
+=> 0x40137c <main+185>:	mov    $0x402206,%edi
+2: $rax = 4
+3: $rdx = 140737352124240
+4: $rdi = 140737352119680
+5: $rsp = (void *) 0x7fffffffda40
+6: $rbp = (void *) 0x7fffffffda90
+7: $eflags = [ PF ZF IF ]
+0x0000000000401381 in main ()
+1: x/i $pc
+=> 0x401381 <main+190>:	call   0x401030 <puts@plt>
+2: $rax = 4
+3: $rdx = 140737352124240
+4: $rdi = 4203014
+5: $rsp = (void *) 0x7fffffffda40
+6: $rbp = (void *) 0x7fffffffda90
+7: $eflags = [ PF ZF IF ]

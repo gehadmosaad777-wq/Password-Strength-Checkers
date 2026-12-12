@@ -1,0 +1,181 @@
+
+main.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <char_type>:
+#define TYPE_LOWER     1
+#define TYPE_UPPER     2
+#define TYPE_DIGIT     3
+#define TYPE_SPECIAL   4
+
+int char_type(char c) {
+   0:	push   %rbp
+   1:	mov    %rsp,%rbp
+   4:	mov    %edi,%eax
+   6:	mov    %al,-0x4(%rbp)
+    if (c >= 'a' && c <= 'z') return TYPE_LOWER;
+   9:	cmpb   $0x60,-0x4(%rbp)
+   d:	jle    1c <char_type+0x1c>
+   f:	cmpb   $0x7a,-0x4(%rbp)
+  13:	jg     1c <char_type+0x1c>
+  15:	mov    $0x1,%eax
+  1a:	jmp    47 <char_type+0x47>
+    else if (c >= 'A' && c <= 'Z') return TYPE_UPPER;
+  1c:	cmpb   $0x40,-0x4(%rbp)
+  20:	jle    2f <char_type+0x2f>
+  22:	cmpb   $0x5a,-0x4(%rbp)
+  26:	jg     2f <char_type+0x2f>
+  28:	mov    $0x2,%eax
+  2d:	jmp    47 <char_type+0x47>
+    else if (c >= '0' && c <= '9') return TYPE_DIGIT;
+  2f:	cmpb   $0x2f,-0x4(%rbp)
+  33:	jle    42 <char_type+0x42>
+  35:	cmpb   $0x39,-0x4(%rbp)
+  39:	jg     42 <char_type+0x42>
+  3b:	mov    $0x3,%eax
+  40:	jmp    47 <char_type+0x47>
+    else return TYPE_SPECIAL;
+  42:	mov    $0x4,%eax
+}
+  47:	pop    %rbp
+  48:	ret
+
+0000000000000049 <get_score>:
+
+int get_score(const char *password) {
+  49:	push   %rbp
+  4a:	mov    %rsp,%rbp
+  4d:	sub    $0x28,%rsp
+  51:	mov    %rdi,-0x28(%rbp)
+    int has_lower = 0, has_upper = 0, has_digit = 0, has_special = 0;
+  55:	movl   $0x0,-0x4(%rbp)
+  5c:	movl   $0x0,-0x8(%rbp)
+  63:	movl   $0x0,-0xc(%rbp)
+  6a:	movl   $0x0,-0x10(%rbp)
+    int score = 0;
+  71:	movl   $0x0,-0x14(%rbp)
+    int i = 0;
+  78:	movl   $0x0,-0x18(%rbp)
+
+    while (password[i] != '\0') {
+  7f:	jmp    d6 <get_score+0x8d>
+        int type = char_type(password[i]);
+  81:	mov    -0x18(%rbp),%eax
+  84:	movslq %eax,%rdx
+  87:	mov    -0x28(%rbp),%rax
+  8b:	add    %rdx,%rax
+  8e:	movzbl (%rax),%eax
+  91:	movsbl %al,%eax
+  94:	mov    %eax,%edi
+  96:	call   9b <get_score+0x52>
+  9b:	mov    %eax,-0x1c(%rbp)
+
+        if (type == TYPE_LOWER) has_lower = 1;
+  9e:	cmpl   $0x1,-0x1c(%rbp)
+  a2:	jne    ad <get_score+0x64>
+  a4:	movl   $0x1,-0x4(%rbp)
+  ab:	jmp    d2 <get_score+0x89>
+        else if (type == TYPE_UPPER) has_upper = 1;
+  ad:	cmpl   $0x2,-0x1c(%rbp)
+  b1:	jne    bc <get_score+0x73>
+  b3:	movl   $0x1,-0x8(%rbp)
+  ba:	jmp    d2 <get_score+0x89>
+        else if (type == TYPE_DIGIT) has_digit = 1;
+  bc:	cmpl   $0x3,-0x1c(%rbp)
+  c0:	jne    cb <get_score+0x82>
+  c2:	movl   $0x1,-0xc(%rbp)
+  c9:	jmp    d2 <get_score+0x89>
+        else has_special = 1;
+  cb:	movl   $0x1,-0x10(%rbp)
+        i++;
+  d2:	addl   $0x1,-0x18(%rbp)
+    while (password[i] != '\0') {
+  d6:	mov    -0x18(%rbp),%eax
+  d9:	movslq %eax,%rdx
+  dc:	mov    -0x28(%rbp),%rax
+  e0:	add    %rdx,%rax
+  e3:	movzbl (%rax),%eax
+  e6:	test   %al,%al
+  e8:	jne    81 <get_score+0x38>
+    }
+
+    if (i >= MIN_LENGTH) score++;
+  ea:	cmpl   $0x7,-0x18(%rbp)
+  ee:	jle    f4 <get_score+0xab>
+  f0:	addl   $0x1,-0x14(%rbp)
+    if (has_lower) score++;
+  f4:	cmpl   $0x0,-0x4(%rbp)
+  f8:	je     fe <get_score+0xb5>
+  fa:	addl   $0x1,-0x14(%rbp)
+    if (has_upper) score++;
+  fe:	cmpl   $0x0,-0x8(%rbp)
+ 102:	je     108 <get_score+0xbf>
+ 104:	addl   $0x1,-0x14(%rbp)
+    if (has_digit) score++;
+ 108:	cmpl   $0x0,-0xc(%rbp)
+ 10c:	je     112 <get_score+0xc9>
+ 10e:	addl   $0x1,-0x14(%rbp)
+    if (has_special) score++;
+ 112:	cmpl   $0x0,-0x10(%rbp)
+ 116:	je     11c <get_score+0xd3>
+ 118:	addl   $0x1,-0x14(%rbp)
+    return score;
+ 11c:	mov    -0x14(%rbp),%eax
+}
+ 11f:	leave
+ 120:	ret
+
+0000000000000121 <main>:
+
+int main(void) {
+ 121:	push   %rbp
+ 122:	mov    %rsp,%rbp
+ 125:	sub    $0x50,%rsp
+    char password[BUFFER_SIZE];
+    int score;
+
+    printf("Enter a password: ");
+ 129:	mov    $0x0,%edi
+ 12e:	mov    $0x0,%eax
+ 133:	call   138 <main+0x17>
+    scanf("%63s", password);
+ 138:	lea    -0x50(%rbp),%rax
+ 13c:	mov    %rax,%rsi
+ 13f:	mov    $0x0,%edi
+ 144:	mov    $0x0,%eax
+ 149:	call   14e <main+0x2d>
+
+    score = get_score(password);
+ 14e:	lea    -0x50(%rbp),%rax
+ 152:	mov    %rax,%rdi
+ 155:	call   15a <main+0x39>
+ 15a:	mov    %eax,-0x4(%rbp)
+    printf("Score  : %d / 5\n", score);
+ 15d:	mov    -0x4(%rbp),%eax
+ 160:	mov    %eax,%esi
+ 162:	mov    $0x0,%edi
+ 167:	mov    $0x0,%eax
+ 16c:	call   171 <main+0x50>
+
+    if (score <= 2) printf("Result : WEAK\n");
+ 171:	cmpl   $0x2,-0x4(%rbp)
+ 175:	jg     183 <main+0x62>
+ 177:	mov    $0x0,%edi
+ 17c:	call   181 <main+0x60>
+ 181:	jmp    19f <main+0x7e>
+    else if (score <= 4) printf("Result : MODERATE\n");
+ 183:	cmpl   $0x4,-0x4(%rbp)
+ 187:	jg     195 <main+0x74>
+ 189:	mov    $0x0,%edi
+ 18e:	call   193 <main+0x72>
+ 193:	jmp    19f <main+0x7e>
+    else printf("Result : STRONG\n");
+ 195:	mov    $0x0,%edi
+ 19a:	call   19f <main+0x7e>
+
+    return 0;
+ 19f:	mov    $0x0,%eax
+ 1a4:	leave
+ 1a5:	ret
