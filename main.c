@@ -45,10 +45,11 @@ void checkPassword(char password[]) {
     }
 }
 
-int main(void) {
+int main() {
     
     char password[65]; // 64 + '\0'
 
+    
     printf("Enter a password: ");
 
     scanf("%64s", password);

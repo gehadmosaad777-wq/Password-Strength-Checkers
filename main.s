@@ -31,7 +31,7 @@ checkPassword:
         movq    -40(%rbp), %rax
         movq    %rax, %rdi
         call    getLength
-        movl    %eax, -28(%rbp)
+        movl    %eax, -28(%rbp) // length
         movl    $0, -4(%rbp)
         movl    $0, -8(%rbp)
         movl    $0, -12(%rbp)
@@ -39,22 +39,22 @@ checkPassword:
         movl    $0, -24(%rbp)
         jmp     .L6
 .L11:
-        movl    -24(%rbp), %eax
-        movslq  %eax, %rdx
-        movq    -40(%rbp), %rax
-        addq    %rdx, %rax
-        movzbl  (%rax), %eax
-        movb    %al, -29(%rbp)
-        cmpb    $96, -29(%rbp)
+        movl    -24(%rbp), %eax // eax = i
+        movslq  %eax, %rdx // rdx = i
+        movq    -40(%rbp), %rax // rax = password
+        addq    %rdx, %rax // password += i ??!?!?
+        movzbl  (%rax), %eax // 00 00 00 64 'a'
+        movb    %al, -29(%rbp) // c
+        cmpb    $96, -29(%rbp) // `, c
         jle     .L7
-        cmpb    $122, -29(%rbp)
+        cmpb    $122, -29(%rbp) // z, c
         jg      .L7
         movl    $1, -4(%rbp)
         jmp     .L8
 .L7:
-        cmpb    $64, -29(%rbp)
+        cmpb    $64, -29(%rbp) // 'A'
         jle     .L9
-        cmpb    $90, -29(%rbp)
+        cmpb    $90, -29(%rbp) // 'Z'
         jg      .L9
         movl    $1, -8(%rbp)
         jmp     .L8
@@ -74,8 +74,8 @@ checkPassword:
 .L8:
         addl    $1, -24(%rbp)
 .L6:
-        movl    -24(%rbp), %eax
-        cmpl    -28(%rbp), %eax
+        movl    -24(%rbp), %eax // eax = i
+        cmpl    -28(%rbp), %eax  //length, i
         jl      .L11
         movl    -4(%rbp), %edx
         movl    -8(%rbp), %eax
@@ -89,7 +89,7 @@ checkPassword:
         jle     .L12
         addl    $1, -20(%rbp)
 .L12:
-        cmpl    $5, -20(%rbp)
+        cmpl    $5, -20(%rbp) // score
         je      .L13
         cmpl    $5, -20(%rbp)
         jg      .L19
@@ -100,8 +100,8 @@ checkPassword:
         jmp     .L19
 .L15:
         movl    -20(%rbp), %eax
-        subl    $3, %eax
-        cmpl    $1, %eax
+        subl    $3, %eax 
+        cmpl    $1, %eax 
         ja      .L19
         jmp     .L18
 .L16:
@@ -132,13 +132,11 @@ main:
         movl    $.LC3, %edi
         movl    $0, %eax
         call    printf
-        leaq    -80(%rbp), %rax
-        movq    %rax, %rsi
+        leaq    -80(%rbp), %rsi
         movl    $.LC4, %edi
         movl    $0, %eax
         call    __isoc23_scanf
-        leaq    -80(%rbp), %rax
-        movq    %rax, %rdi
+        leaq    -80(%rbp), %rdi
         call    checkPassword
         call    getchar
         call    getchar
