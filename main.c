@@ -17,8 +17,8 @@ void checkPassword(char password[]) {
     int score, i;
     char c;
 
-    if (length > 100) {
-        printf("Maximum password length is 100 characters.\n");
+    if (length > 64) {
+        printf("Maximum password length is 64 characters.\n");
         return;
     }
 
@@ -56,8 +56,10 @@ int main(void) {
     printf("Enter a password: ");
 
     scanf("%64s", password);
-    
+
     checkPassword(password);
+
+    getchar(); getchar();
 
     return 0;
 }
