@@ -1,4 +1,4 @@
-\getLength:
+getLength:
         pushq   %rbp
         movq    %rsp, %rbp
         movq    %rdi, -24(%rbp)
