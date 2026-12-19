@@ -1,20 +1,20 @@
 getLength:
-        pushq   %rbp
+        pushq   %rbp              
         movq    %rsp, %rbp
-        movq    %rdi, -24(%rbp)
-        movl    $0, -4(%rbp)
-        jmp     .L2
+        movq    %rdi, -24(%rbp)    // save the address
+        movl    $0, -4(%rbp)       // length = 0
+        jmp     .L2                // test the loop condition first
 .L3:
-        addl    $1, -4(%rbp)
+        addl    $1, -4(%rbp)       // length++
 .L2:
         movl    -4(%rbp), %eax
-        movslq  %eax, %rdx
+        movslq  %eax, %rdx         // rdx = length (64-bit)
         movq    -24(%rbp), %rax
-        addq    %rdx, %rax
-        movzbl  (%rax), %eax
-        testb   %al, %al
-        jne     .L3
-        movl    -4(%rbp), %eax
+        addq    %rdx, %rax         //rax = address of password[length]
+        movzbl  (%rax), %eax       // eax = password[length]
+        testb   %al, %al           // is it '\0' ?
+        jne     .L3                // no: keep counting
+        movl    -4(%rbp), %eax     // return length
         popq    %rbp
         ret
 .LC0:
@@ -23,38 +23,39 @@ getLength:
         .string "Strength: Moderate"
 .LC2:
         .string "Strength: Strong"
+
 checkPassword:
         pushq   %rbp
         movq    %rsp, %rbp
-        subq    $48, %rsp
+        subq    $48, %rsp          // room for the local variables
         movq    %rdi, -40(%rbp)
         movq    -40(%rbp), %rax
         movq    %rax, %rdi
         call    getLength
-        movl    %eax, -28(%rbp) // length
-        movl    $0, -4(%rbp)
-        movl    $0, -8(%rbp)
-        movl    $0, -12(%rbp)
-        movl    $0, -16(%rbp)
-        movl    $0, -24(%rbp)
+        movl    %eax, -28(%rbp)   // length = getLength(password)
+        movl    $0, -4(%rbp)      // lower = 0
+        movl    $0, -8(%rbp)      // upper = 0
+        movl    $0, -12(%rbp)     // digit =0
+        movl    $0, -16(%rbp)     // special = 0
+        movl    $0, -24(%rbp)     // i =0
         jmp     .L6
 .L11:
-        movl    -24(%rbp), %eax // eax = i
-        movslq  %eax, %rdx // rdx = i
-        movq    -40(%rbp), %rax // rax = password
-        addq    %rdx, %rax // password += i ??!?!?
-        movzbl  (%rax), %eax // 00 00 00 64 'a'
-        movb    %al, -29(%rbp) // c
-        cmpb    $96, -29(%rbp) // `, c
+        movl    -24(%rbp), %eax  // eax = i
+        movslq  %eax, %rdx       // rdx = i
+        movq    -40(%rbp), %rax  // rax = password
+        addq    %rdx, %rax       
+        movzbl  (%rax), %eax     
+        movb    %al, -29(%rbp)  
+        cmpb    $96, -29(%rbp)   
         jle     .L7
-        cmpb    $122, -29(%rbp) // z, c
+        cmpb    $122, -29(%rbp)  
         jg      .L7
         movl    $1, -4(%rbp)
         jmp     .L8
 .L7:
-        cmpb    $64, -29(%rbp) // 'A'
+        cmpb    $64, -29(%rbp)
         jle     .L9
-        cmpb    $90, -29(%rbp) // 'Z'
+        cmpb    $90, -29(%rbp)
         jg      .L9
         movl    $1, -8(%rbp)
         jmp     .L8
@@ -128,7 +129,7 @@ checkPassword:
 main:
         pushq   %rbp
         movq    %rsp, %rbp
-        subq    $80, %rsp
+        subq    $80, %rsp  
         movl    $.LC3, %edi
         movl    $0, %eax
         call    printf
@@ -138,8 +139,8 @@ main:
         call    __isoc23_scanf
         leaq    -80(%rbp), %rdi
         call    checkPassword
+        call    getchar       
         call    getchar
-        call    getchar
-        movl    $0, %eax
+        movl    $0, %eax      
         leave
         ret
